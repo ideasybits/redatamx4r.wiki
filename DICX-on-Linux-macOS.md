@@ -1,0 +1,1 @@
+This sections shows how to work with dicionaries in Linux and macOS.
